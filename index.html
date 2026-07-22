@@ -35,34 +35,43 @@
 
 <body>
 
-    <!-- ========================= -->
-    <!-- Navigation -->
-    <!-- ========================= -->
+<header class="header">
 
-    <header>
+    <div class="container">
 
         <nav class="navbar">
 
-            <div class="logo">
+            <!-- Logo -->
 
-                <img src="assets/images/logo.png"
-                     alt="Eduardo Gonzalez Logo">
+            <a href="#" class="logo">
 
-            </div>
+                EG
 
-            <ul class="nav-links">
+            </a>
 
-                <li><a href="#">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
+            <!-- Navigation -->
+
+            <ul class="nav-menu">
+
+                <li>
+                    <a href="#hero">Home</a>
+                </li>
+                <li>
+                    <a href="#about">About</a>
+                </li>
+                <li>
+                    <a href="#projects">Projects</a>
+                </li>
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
 
             </ul>
 
-            <a class="resume-btn"
-               href="resume/Eduardo_Gonzalez_Resume.pdf"
-               target="_blank">
+            <!-- Resume -->
+
+            <a href="resume/Eduardo_Gonzalez_Resume.pdf"
+               class="resume-link">
 
                 Resume
 
@@ -70,53 +79,70 @@
 
         </nav>
 
-    </header>
+    </div>
+
+</header>
 
     <!-- ========================= -->
-    <!-- Hero -->
+    <!-- MAIN -->
     <!-- ========================= -->
 
-    <section class="hero">
+    <main>
 
-        <div class="hero-left">
+        <!-- Hero Section -->
+        <!-- ==========================================
+     HERO
+========================================== -->
 
-            <h1>
+<section id="hero" class="hero">
 
-                TECHNOLOGY
-                <span>PROFESSIONAL</span>
+    <div class="container hero-container">
 
-            </h1>
+        <!-- ==========================
+             LEFT COLUMN
+        =========================== -->
 
-            <p>
+        <div class="hero-content">
 
-                Building software, improving business
-                processes, and delivering technology
-                solutions through collaboration,
-                innovation, and modern development
-                practices.
+            <p class="hero-subtitle">
+
+                Hello, I'm
 
             </p>
 
-            <div class="specialties">
+            <h1 class="hero-title">
 
-                <div>Software Development</div>
-                <div>Information Technology</div>
-                <div>Project Management</div>
+                Eduardo Gonzalez
 
-            </div>
+            </h1>
+
+            <h2 class="hero-heading">
+
+                Technology Professional
+
+            </h2>
+
+            <p class="hero-description">
+
+                Passionate about software development,
+                information technology, and project management.
+                I enjoy building applications, solving complex
+                problems, and creating technology solutions that
+                improve efficiency and user experience. hey
+
+            </p>
 
             <div class="hero-buttons">
 
-                <a href="#projects"
-                   class="primary-btn">
+                <a href="#projects" class="btn btn-primary">
 
                     View Projects
 
                 </a>
 
                 <a href="resume/Eduardo_Gonzalez_Resume.pdf"
-                   target="_blank"
-                   class="secondary-btn">
+
+                   class="btn btn-secondary">
 
                     Download Resume
 
@@ -124,53 +150,68 @@
 
             </div>
 
-        </div>
+            <div class="hero-skills">
 
-        <div class="hero-right">
+                <span>Software Development</span>
 
-            <img class="background-graphic"
-                 src="assets/images/background.png"
-                 alt="Technology Background">
+                <span>Information Technology</span>
 
-            <img class="profile-image"
-                 src="assets/images/Eduardo.jpg"
-                 alt="Eduardo Gonzalez">
+                <span>Project Management</span>
+
+            </div>
 
         </div>
 
-    </section>
+        <!-- ==========================
+             RIGHT COLUMN
+        =========================== -->
+
+        <div class="hero-image">
+
+            <img
+                src="assets/images/background.png"
+                alt=""
+                class="hexagon-bg">
+
+            <img
+                src="assets/images/Eduardo.jpeg"
+                alt="Eduardo Gonzalez"
+                class="profile-photo">
+
+        </div>
+
+    </div>
+
+</section>
+        <!-- About Section -->
+        <section id="about">
+
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+
+        </section>
+
+    </main>
 
     <!-- ========================= -->
-    <!-- About -->
+    <!-- FOOTER -->
     <!-- ========================= -->
 
-    <section id="about">
+    <footer>
 
-    </section>
-
-    <!-- ========================= -->
-    <!-- Projects -->
-    <!-- ========================= -->
-
-    <section id="projects">
-
-    </section>
-
-    <!-- ========================= -->
-    <!-- Experience -->
-    <!-- ========================= -->
-
-    <section id="experience">
-
-    </section>
-
-    <!-- ========================= -->
-    <!-- Contact -->
-    <!-- ========================= -->
-
-    <section id="contact">
-
-    </section>
+    </footer>
 
     <script src="js/script.js"></script>
 
