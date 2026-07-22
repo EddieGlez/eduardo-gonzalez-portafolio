@@ -363,4 +363,43 @@ section {
 
 }
 
+/* ==========================================
+   SECTION HEADERS
+========================================== */
 
+.section-header {
+    max-width: 700px;
+    margin: 0 auto 5rem;
+    text-align: center;
+}
+
+.section-label {
+    display: inline-block;
+    margin-bottom: 1rem;
+
+    color: var(--secondary-color);
+
+    font-size: var(--font-size-sm);
+
+    font-weight: var(--font-bold);
+
+    letter-spacing: 3px;
+}
+
+.section-title {
+    margin-bottom: 1.5rem;
+
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+
+    font-weight: var(--font-extrabold);
+
+    color: var(--heading-color);
+}
+
+.section-description {
+    color: var(--gray);
+
+    font-size: var(--font-size-md);
+
+    line-height: 1.8;
+}

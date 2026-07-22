@@ -48,3 +48,20 @@
     }
 
 }
+
+/* ==========================================================
+   SUBTLE BACKGROUND FLOAT
+========================================================== */
+
+@keyframes backgroundFloat {
+
+    0%,
+    100% {
+        transform: translateY(-50%) rotate(12deg);
+    }
+
+    50% {
+        transform: translateY(calc(-50% - 12px)) rotate(14deg);
+    }
+
+}
