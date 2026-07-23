@@ -27,6 +27,7 @@
     <link rel="stylesheet" href="css/about.css">
     <link rel="stylesheet" href="css/projects.css">
     <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/animations.css">
 
 </head>
@@ -41,11 +42,10 @@
 
             <!-- Logo -->
 
-            <a href="#" class="logo">
-
-                EG
-
-            </a>
+      <a href="#hero" class="logo" aria-label="Eduardo Gonzalez — Home">
+    <img src="assets/logos/eg_logo.png"
+         alt="Eduardo Gonzalez logo">
+</a>
 
             <!-- Navigation -->
 
@@ -125,7 +125,7 @@
                 improve efficiency and user experience. 
 
             </p>
-
+<!--
             <div class="hero-buttons">
 
                 <a href="#projects" class="btn btn-primary">
@@ -144,6 +144,8 @@
 
             </div>
 
+            -->
+
             <div class="hero-skills">
 
                 <span>Software Development</span>
@@ -153,6 +155,30 @@
                 <span>Project Management</span>
 
             </div>
+
+            <div class="hero-socials">
+
+    <a
+        href="https://github.com/EddieGlez"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Visit Eduardo Gonzalez on GitHub">
+
+        <i data-lucide="github"></i>
+
+    </a>
+
+    <a
+        href="https://www.linkedin.com/in/eddie-glez"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Visit Eduardo Gonzalez on LinkedIn">
+
+        <i data-lucide="linkedin"></i>
+
+    </a>
+
+</div>
 
         </div>
 
@@ -557,8 +583,7 @@
                </div>
         </section>
 
-        </section>
-
+        
 
         <!-- Contact Section -->
 <section id="contact" class="contact">
@@ -594,13 +619,13 @@
             <div class="contact-links">
 
                 <a
-                    href="YOUR_LINKEDIN_URL"
+                    href="https://www.linkedin.com/in/eddie-glez"
                     class="contact-link"
                     target="_blank"
                     rel="noopener noreferrer">
 
                     <i data-lucide="linkedin"></i>
-                    LinkedIn |  
+                     
 
                 </a>
 
@@ -611,7 +636,7 @@
                     rel="noopener noreferrer">
 
                     <i data-lucide="github"></i>
-                    GitHub |
+                     
 
                 </a>
 
@@ -622,7 +647,7 @@
                     rel="noopener noreferrer">
 
                     <i data-lucide="file-text"></i>
-                    Resume
+                    
 
                 </a>
 
@@ -636,15 +661,35 @@
 
     </main>
 
-    <!-- ========================= -->
-    <!-- FOOTER -->
-    <!-- ========================= -->
+  <!-- Footer -->
+<footer class="footer">
 
-    <footer>
+    <div class="container footer-container">
 
-    </footer>
+      <a href="#hero" class="logo footer-logo" aria-label="Return to the top">
 
-    <script src="https://unpkg.com/lucide@latest"></script> 
+    <img
+        src="assets/logos/eg_logo.png"
+        alt="Eduardo Gonzalez logo">
+
+</a>
+
+        <p class="footer-text">
+            Designed and developed by Eduardo Gonzalez.
+        </p>
+
+        <a href="#hero" class="footer-top-link">
+            Back to top
+            <i data-lucide="arrow-up"></i>
+        </a>
+
+    </div>
+
+</footer>
+
+    
+
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
     <script src="js/script.js"></script>
 
 </body>
