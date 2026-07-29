@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Deli Lama | Eduardo Gonzalez</title>
+
+    <meta
+        name="description"
+        content="Deli Lama is a desktop ordering application developed by Eduardo Gonzalez using C#, WPF, XAML, and .NET.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Portfolio design system -->
+    <link rel="stylesheet" href="../../css/variables.css">
+
+    <!-- Project page styles -->
+    <link rel="stylesheet" href="deli-lama.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="project-header">
+
+        <div class="container project-nav">
+
+            <a
+                href="../../index.html"
+                class="project-logo"
+                aria-label="Return to Eduardo Gonzalez portfolio">
+
+                <img
+                    src="../../assets/logos/eg_logo.png"
+                    alt="Eduardo Gonzalez logo">
+
+            </a>
+
+            <a
+                href="../../index.html#projects"
+                class="back-link">
+
+                <i data-lucide="arrow-left"></i>
+                Back to Projects
+
+            </a>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- Project Hero -->
+        <section class="project-hero">
+
+            <div class="container project-hero-container">
+
+                <div class="project-introduction">
+
+                    <p class="project-label">
+                        DESKTOP APPLICATION
+                    </p>
+
+                    <h1>Deli Lama</h1>
+
+                    <p class="project-summary">
+                        A desktop sandwich-ordering application that allows
+                        customers to customize an order, receive real-time
+                        pricing, validate required selections, and review a
+                        complete order summary.
+                    </p>
+
+                    <ul class="project-technologies"
+                        aria-label="Technologies used">
+
+                        <li>C#</li>
+                        <li>WPF</li>
+                        <li>XAML</li>
+                        <li>.NET</li>
+
+                    </ul>
+
+                    <div class="project-actions">
+
+                        <a
+                            href="YOUR_GITHUB_URL"
+                            class="btn btn-primary"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i data-lucide="github"></i>
+                            View on GitHub
+
+                        </a>
+
+                        <a
+                            href="#gallery"
+                            class="btn btn-secondary">
+
+                            <i data-lucide="images"></i>
+                            View Screenshots
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="project-preview">
+
+                    <img
+                        src="images/deli-lama-ui2.png"
+                        alt="Deli Lama application showing a customized sandwich order">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Overview -->
+        <section class="project-section">
+
+            <div class="container narrow-container">
+
+                <div class="section-heading">
+
+                    <p class="project-label">
+                        OVERVIEW
+                    </p>
+
+                    <h2>About the project</h2>
+
+                </div>
+
+                <p class="large-copy">
+                    Deli Lama was created to demonstrate desktop application
+                    development with C# and WPF. The interface guides the user
+                    through building a sandwich order while calculating the
+                    cost based on bread, protein, upgrades, size, and donation
+                    selections.
+                </p>
+
+                <p>
+                    The project combines interface design, event-driven
+                    programming, input validation, calculations, and order
+                    confirmation in one complete workflow.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Features -->
+        <section class="project-section alternate-section">
+
+            <div class="container">
+
+                <div class="section-heading centered-heading">
+
+                    <p class="project-label">
+                        FEATURES
+                    </p>
+
+                    <h2>What the application does</h2>
+
+                </div>
+
+                <div class="features-grid">
+
+                    <article class="feature-card">
+
+                        <div class="feature-icon">
+                            <i data-lucide="sandwich"></i>
+                        </div>
+
+                        <h3>Custom Orders</h3>
+
+                        <p>
+                            Users select bread, protein, fresh vegetables,
+                            meal upgrades, and sandwich size.
+                        </p>
+
+                    </article>
+
+                    <article class="feature-card">
+
+                        <div class="feature-icon">
+                            <i data-lucide="calculator"></i>
+                        </div>
+
+                        <h3>Real-Time Pricing</h3>
+
+                        <p>
+                            The application updates the order cost as the user
+                            changes selections or adds a donation.
+                        </p>
+
+                    </article>
+
+                    <article class="feature-card">
+
+                        <div class="feature-icon">
+                            <i data-lucide="circle-alert"></i>
+                        </div>
+
+                        <h3>Input Validation</h3>
+
+                        <p>
+                            Required selections are validated, and helpful
+                            messages guide the user when information is
+                            missing.
+                        </p>
+
+                    </article>
+
+                    <article class="feature-card">
+
+                        <div class="feature-icon">
+                            <i data-lucide="receipt-text"></i>
+                        </div>
+
+                        <h3>Order Summary</h3>
+
+                        <p>
+                            A confirmation screen displays the final choices
+                            and estimated total after the order is submitted.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="project-section">
+
+            <div class="container">
+
+                <div class="section-heading centered-heading">
+
+                    <p class="project-label">
+                        APPLICATION GALLERY
+                    </p>
+
+                    <h2>Interface and workflow</h2>
+
+                    <p>
+                        The screenshots below demonstrate the ordering process,
+                        validation behavior, price calculation, and final order
+                        confirmation.
+                    </p>
+
+                </div>
+
+                <div class="gallery-grid">
+
+                    <figure class="gallery-item">
+
+                        <img
+                            src="images/deli-lama-ui1.png"
+                            alt="Deli Lama initial order form">
+
+                        <figcaption>
+                            Initial order form with bread, protein, upgrades,
+                            size, and donation options.
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="gallery-item">
+
+                        <img
+                            src="images/deli-lama-ui2.png"
+                            alt="Deli Lama customized order with updated pricing">
+
+                        <figcaption>
+                            Customized order showing automatic price updates.
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="gallery-item">
+
+                        <img
+                            src="images/deli-lama-ui3.png"
+                            alt="Deli Lama validation message for missing bread selection">
+
+                        <figcaption>
+                            Validation feedback appears when a required option
+                            has not been selected.
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="gallery-item">
+
+                        <img
+                            src="images/deli-lama-ui4.png"
+                            alt="Deli Lama order confirmation screen">
+
+                        <figcaption>
+                            Final confirmation screen summarizing the order and
+                            estimated total.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Lessons -->
+        <section class="project-section alternate-section">
+
+            <div class="container narrow-container">
+
+                <div class="section-heading">
+
+                    <p class="project-label">
+                        DEVELOPMENT TAKEAWAYS
+                    </p>
+
+                    <h2>What I practiced</h2>
+
+                </div>
+
+                <ul class="takeaways-list">
+
+                    <li>
+                        Building a desktop user interface with WPF and XAML
+                    </li>
+
+                    <li>
+                        Handling user interactions with event-driven C#
+                    </li>
+
+                    <li>
+                        Validating required inputs before submission
+                    </li>
+
+                    <li>
+                        Updating totals dynamically based on user selections
+                    </li>
+
+                    <li>
+                        Presenting a clear order confirmation and summary
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+        <!-- Final CTA -->
+        <section class="project-cta">
+
+            <div class="container project-cta-content">
+
+                <p class="project-label">
+                    SOURCE CODE
+                </p>
+
+                <h2>Explore how Deli Lama was built.</h2>
+
+                <p>
+                    View the repository to review the C#, WPF, and XAML
+                    implementation.
+                </p>
+
+                <a
+                    href="YOUR_GITHUB_URL"
+                    class="btn btn-primary"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <i data-lucide="github"></i>
+                    View GitHub Repository
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="project-footer">
+
+        <div class="container project-footer-container">
+
+            <p>
+                Designed and developed by Eduardo Gonzalez.
+            </p>
+
+            <a href="#top">
+                Back to top
+                <i data-lucide="arrow-up"></i>
+            </a>
+
+        </div>
+
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+        });
+    </script>
+
+</body>
+
+</html>
