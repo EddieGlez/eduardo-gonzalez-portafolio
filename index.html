@@ -49,7 +49,18 @@
 
             <!-- Navigation -->
 
-            <ul class="nav-menu">
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+
+             <i data-lucide="menu"></i>
+
+            </button>
+
+            <ul class="nav-menu" id="primary-navigation">
 
                 <li>
                     <a href="#hero">Home</a>
@@ -64,17 +75,19 @@
                     <a href="#contact">Contact</a>
                 </li>
 
+                <li class="mobile-resume-item">
+
+                  <a href="resume/Eduardo_Gonzalez_Resume.pdf" target="_blank"
+                        rel="noopener noreferrer"> Resume </a>
+
+</li>
+
             </ul>
 
             <!-- Resume -->
 
-            <a href="resume/Eduardo_Gonzalez_Resume.pdf"
-               class="resume-link">
-
-                Resume
-
-            </a>
-
+          <a href="resume/Eduardo_Gonzalez_Resume.pdf" class="resume-link"
+            target="_blank" rel="noopener noreferrer"> Resume </a>
         </nav>
 
     </div>
@@ -125,26 +138,7 @@
                 improve efficiency and user experience. 
 
             </p>
-<!--
-            <div class="hero-buttons">
 
-                <a href="#projects" class="btn btn-primary">
-
-                    View Projects
-
-                </a>
-
-                <a href="resume/Eduardo_Gonzalez_Resume.pdf"
-
-                   class="btn btn-secondary">
-
-                    Download Resume
-
-                </a>
-
-            </div>
-
-            -->
 
             <div class="hero-skills">
 
@@ -354,6 +348,75 @@
 
             <div class="projects-grid">
 
+                <!-- SupplyMe -->
+<article class="project-card">
+
+    <div class="project-cover project-cover-supplyme" aria-hidden="true">
+
+        <div class="project-cover-icon">
+            <i data-lucide="shopping-cart"></i>
+        </div>
+
+        <p>SupplyMe</p>
+
+        <span>PHP · MySQL · JavaScript</span>
+
+    </div>
+
+    <div class="project-content">
+
+        <p class="project-category">
+            E-Commerce Web Application
+        </p>
+
+        <h3 class="project-title">
+            SupplyMe
+        </h3>
+
+        <p class="project-description">
+            A full-stack e-commerce application built with PHP and MySQL.
+            Users can browse products, sign in, add items to a shopping
+            cart, update quantities, remove products, and review their
+            order total before checkout.
+        </p>
+
+        <ul class="project-tech" aria-label="Technologies used">
+            <li>PHP</li>
+            <li>MySQL</li>
+            <li>JavaScript</li>
+            <li>HTML</li>
+            <li>CSS</li>
+        </ul>
+
+        <div class="project-links">
+
+            <a
+                href="projects/supplyme/index.php"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <i data-lucide="external-link"></i>
+                Live Demo
+
+            </a>
+
+            <a
+                href="https://github.com/EddieGlez/supplyme"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <i data-lucide="github"></i>
+                GitHub
+
+            </a>
+        </div>
+    </div>
+       
+
+</article>
+
     <!-- Deli Lama -->
     <article class="project-card">
 
@@ -475,11 +538,11 @@
              <i data-lucide="clapperboard"></i>
         </div>
 
-    <p>Movie App</p>
+     <p>Movie App</p>
 
-    <span>JavaScript · REST API</span>
+     <span>JavaScript · REST API</span>
 
-</div>
+        </div>
 
         <div class="project-content">
 
@@ -579,8 +642,13 @@
 
     </article>
 
-</div>
-               </div>
+      
+               
+
+ </div>
+
+    </div>
+
         </section>
 
         

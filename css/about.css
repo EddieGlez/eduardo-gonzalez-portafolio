@@ -137,3 +137,108 @@
     position: relative;
     z-index: 1;
 }
+
+/* ==========================================================
+   ABOUT — TABLET
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: var(--space-2xl);
+    }
+
+    .about-content {
+        max-width: 700px;
+        margin-inline: auto;
+    }
+
+    .about-content p {
+        max-width: none;
+    }
+
+    .about-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-hexagon {
+        right: -25%;
+        width: 600px;
+        opacity: 0.07;
+    }
+
+}
+
+
+/* ==========================================================
+   ABOUT — MOBILE
+========================================================== */
+
+@media (max-width: 600px) {
+
+    .about {
+        padding-block: var(--space-3xl);
+    }
+
+    .about .section-header {
+        margin-bottom: var(--space-2xl);
+    }
+
+    .about-container {
+        display: block;
+    }
+
+    .about-content {
+        margin-bottom: var(--space-2xl);
+    }
+
+    .about-content h3 {
+        margin-bottom: var(--space-md);
+
+        font-size: 1.65rem;
+        line-height: 1.2;
+    }
+
+    .about-content p {
+        margin-bottom: var(--space-md);
+
+        font-size: var(--font-size-sm);
+        line-height: 1.75;
+    }
+
+    .about-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+
+    .about-card {
+        padding: var(--space-lg);
+    }
+
+    .card-icon {
+        width: 48px;
+        height: 48px;
+
+        margin-bottom: var(--space-md);
+    }
+
+    .card-icon svg {
+        width: 23px;
+        height: 23px;
+    }
+
+    .about-card h4 {
+        font-size: var(--font-size-base);
+    }
+
+    .about-card p {
+        font-size: var(--font-size-sm);
+    }
+
+    .about-hexagon {
+        display: none;
+    }
+
+}
