@@ -398,6 +398,7 @@ section {
     display: flex;
     justify-content: center;
     align-items: center;
+   
 }
 
 
@@ -424,15 +425,10 @@ section {
 .hexagon-bg {
 
     position: absolute;
-
     width: 115%;
-
     max-width: 650px;
-
-    opacity: .18;
-
+    opacity: .50;
     animation: float 8s ease-in-out infinite;
-
     pointer-events: none;
 
 }
@@ -440,20 +436,14 @@ section {
 .profile-photo {
 
     position: relative;
-
-    width: 420px;
-
+    width: 350px;
     aspect-ratio: 1;
-
     object-fit: cover;
-
-    border-radius: 50%;
-
+    border-radius: 60%;
     border: 6px solid rgba(255,255,255,.08);
-
     box-shadow: var(--shadow-lg);
-
     z-index: 2;
+     transform: translateY(-70px);
 
 }
 
